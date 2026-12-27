@@ -1,0 +1,73 @@
+{
+  "schema_version": "1.0.0",
+  "project": "QuanTrac_HHM — HHM Platform",
+  "portal_url": "https://hhm-3m.blogspot.com/",
+  "contact": {
+    "owner": "Đào Duy Hùng",
+    "location": "Đại Đồng, Bắc Ninh, Việt Nam",
+    "email": "duyhungbn.xyz@gmail.com",
+    "phone_zalo": "+84972588507"
+  },
+  "updated_at": "2026-12-28",
+  "kb_entries": [
+    {
+      "id": "overview-compliance",
+      "category": "tong_quan",
+      "title": "Tổng quan & Tuân thủ quy chuẩn",
+      "tags": ["quantrac_hhm", "v4_ai", "thong tu 10", "btnmt", "qcvn 40", "5 phut"],
+      "answer": "QuanTrac_HHM thu thập dữ liệu datalogger đa nguồn theo chu kỳ 5 phút, đánh giá QCVN 40:2011/BTNMT, tuân thủ Thông tư 10/2021/TT-BTNMT, hỗ trợ PWA Web và màn hình trình chiếu TV/LED /display luân phiên."
+    },
+    {
+      "id": "ftp-puller-oneway",
+      "category": "van_hanh",
+      "title": "HHM_FTP_Puller — Tải 1 chiều & chống tệp rỗng",
+      "tags": ["ftp", "ftps", "sftp", "puller", "tai 1 chieu", "zero-byte", "o dia"],
+      "answer": "Đồng bộ FTP, FTPS, SFTP theo 2 luồng ưu tiên tệp mới/cũ, lọc theo năm/ngày gần đây, chống tệp rỗng (zero-byte) và xử lý di chuyển tệp an toàn khác ổ đĩa."
+    },
+    {
+      "id": "monitoring-alerts",
+      "category": "van_hanh",
+      "title": "Giám sát chuẩn, tính trung bình 8 giờ & cảnh báo đa kênh",
+      "tags": ["8 gio", "hieu chuan", "mat ket noi", "canh bao", "telegram", "zalo", "whatsapp", "messenger", "spam"],
+      "answer": "Tự động tính trung bình 8 giờ, tách riêng trạng thái hiệu chuẩn và mất kết nối, thống kê quý/năm, phát hiện bất thường bằng AI (V4_AI) và gửi cảnh báo chống lặp tin qua Telegram, Zalo, WhatsApp, Messenger."
+    },
+    {
+      "id": "deploy-install",
+      "category": "cai_dat",
+      "title": "Cài đặt trên Windows (.exe), Docker & Synology NAS",
+      "tags": ["cai dat", "windows", "exe", "onedir", "background", "docker", "synology", "nas", "utc+7"],
+      "answer": "Trên Windows (.exe) nên chạy chế độ onedir/background để tách luồng thu thập khỏi giao diện. Trên Docker hoặc Synology NAS cần mount đúng thư mục dữ liệu, phân quyền đọc/ghi và đồng bộ múi giờ UTC+7."
+    },
+    {
+      "id": "licensing-rbac",
+      "category": "cap_phep",
+      "title": "6 gói bản quyền & phân quyền RBAC 3 cấp",
+      "tags": ["ban quyen", "dung thu 1 tuan", "15 ngay", "6 thang", "1 nam", "1 lan", "vinh vien", "rbac", "ma thiet bi", "pin"],
+      "answer": "Gói bản quyền gồm: Dùng thử 1 tuần, Dùng thử 15 ngày, 6 tháng, 1 năm, 1 lần, Vĩnh viễn. RBAC 3 cấp (Admin / Operator / Viewer) xác thực PIN và tự động hạ quyền khi nhàn rỗi. Khi đăng ký gửi đơn vị, người liên hệ, SĐT, email nhận key, mã thiết bị và bản phần mềm."
+    },
+    {
+      "id": "troubleshooting-connections",
+      "category": "khac_phuc_loi",
+      "title": "Khắc phục sự cố kết nối & Proxy bị chặn",
+      "tags": ["loi", "ket noi", "ftp loi", "proxy", "apps script", "fallback", "offline", "timeout"],
+      "answer": "1) Lỗi FTP/SFTP: kiểm tra cổng, firewall, thông tin xác thực và quyền ghi thư mục đích. 2) Tệp không vào trạm: kiểm tra bộ lọc năm/ngày và tệp 0-byte. 3) Giao diện đứng: chuyển sang onedir/background. 4) Proxy Apps Script trả HTML/bị chặn: bật KB Offline fallback và dùng nút copy/email/tải .txt."
+    },
+    {
+      "id": "blogspot-ai-update-workflow",
+      "category": "cap_nhat_blogspot",
+      "title": "Quy trình cập nhật thông tin mới từ Blogspot cho AI sử dụng",
+      "tags": ["blogspot", "cap nhat", "json feed", "kb offline", "ai", "nhan", "release"],
+      "answer": "Bước 1: Đăng bài/trang mới trên Blogspot gắn nhãn (VD: Release, QuanTrac_HHM). Bước 2: Cập nhật các mục mới vào file hhm-kb-offline.json (hoặc mảng KB_FAQ). Bước 3: Tải file JSON lên host/repo có CORS hoặc dán bản cập nhật vào trang Blogger. Bước 4: Trong chatbot, ưu tiên đọc KB Offline mới nhất trước khi gọi Proxy (có timeout để tự fallback)."
+    }
+  ],
+  "blogspot_update_guide": {
+    "labels_recommended": ["Release", "QuanTrac_HHM", "V4_AI", "HuongDan"],
+    "feed_endpoint_template": "https://hhm-3m.blogspot.com/feeds/posts/default/-/Release?alt=json&max-results=20",
+    "steps": [
+      "Soạn bài cập nhật phiên bản hoặc hướng dẫn khắc phục lỗi trên Blogger và gắn nhãn chuẩn.",
+      "Thêm bản ghi mới vào mảng kb_entries trong hhm-kb-offline.json (giữ id duy nhất, tags không dấu lẫn có dấu, answer ngắn gọn).",
+      "Xuất bản file JSON ở vị trí mà trang có thể fetch (hoặc nhúng trực tiếp vào script nếu chạy 100% offline).",
+      "Kiểm tra lại ô tìm kiếm phiên bản và chatbot bằng 2-3 từ khóa thực tế (ví dụ: FTP, V4_AI, 6 thang)."
+    ]
+  }
+}
