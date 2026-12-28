@@ -1,0 +1,94 @@
+{
+  "schema_version": "1.0",
+  "publisher": {
+    "brand": "HHM Platform",
+    "copyright_owner": "Đào Duy Hùng",
+    "address": "Đại Đồng, TP. Bắc Ninh, Việt Nam",
+    "blog_url": "https://hhm-3m.blogspot.com/",
+    "support_email": "duyhungbn.xyz@gmail.com",
+    "support_phone": "+84972588507",
+    "auth_manager": "HHM_Auth_Store_Viewer"
+  },
+  "compliance": {
+    "circular": "Thông tư 10/2021/TT-BTNMT",
+    "reference_standard": "QCVN 40:2011/BTNMT",
+    "telemetry_units": {
+      "flow": "m³/h",
+      "cod": "mg/l",
+      "tss": "mg/l",
+      "nh4": "mg/l"
+    }
+  },
+  "channel": "stable",
+  "released_at": "2026-12-26T00:00:00+07:00",
+  "products": {
+    "QuanTrac_HHM": {
+      "latest_version": "V4_AI",
+      "previous_stable": "V3.5.79_v5",
+      "min_supported_version": "V3.5.40",
+      "mandatory_update": false,
+      "release_notes_vi": [
+        "Phát hiện bất thường bằng AI và cảnh báo đa kênh chống spam.",
+        "Trình chiếu TV/LED /display luân phiên và hỗ trợ PWA đa thiết bị.",
+        "Chuẩn hóa đơn vị lưu lượng m³/h và đồng bộ quy chuẩn Thông tư 10/2021/TT-BTNMT."
+      ],
+      "release_notes_en": [
+        "AI anomaly detection with anti-spam multi-channel alerts.",
+        "Rotating TV/LED /display mode and cross-device PWA support.",
+        "Normalized flow units (m³/h) aligned with Circular 10/2021/TT-BTNMT."
+      ],
+      "artifacts": {
+        "windows_x64_zip": {
+          "file_name": "QuanTrac_HHM_V4_AI_win64.zip",
+          "url": "https://releases.example.org/hhm/QuanTrac_HHM_V4_AI_win64.zip",
+          "size_bytes": 0,
+          "sha256": "REPLACE_WITH_REAL_64_HEX_SHA256_QUANT_RAC_V4_AI"
+        },
+        "windows_exe": {
+          "file_name": "QuanTrac_HHM.exe",
+          "url": "https://releases.example.org/hhm/QuanTrac_HHM.exe",
+          "size_bytes": 0,
+          "sha256": "REPLACE_WITH_REAL_64_HEX_SHA256_QUANT_RAC_EXE"
+        }
+      }
+    },
+    "DATALOGGER_5_MIN_STUDIO": {
+      "latest_version": "v5.11",
+      "mandatory_update": false,
+      "artifacts": {
+        "windows_x64_zip": {
+          "file_name": "Datalogger_5Min_Studio_v5.11.zip",
+          "url": "https://releases.example.org/hhm/Datalogger_5Min_Studio_v5.11.zip",
+          "size_bytes": 0,
+          "sha256": "REPLACE_WITH_REAL_64_HEX_SHA256_STUDIO_V5_11"
+        }
+      }
+    },
+    "HHM_FTP_Puller": {
+      "latest_version": "V3.5.79_v5",
+      "transfer_mode": "1-way-download-only",
+      "protocols": ["FTP", "FTPS", "SFTP"],
+      "artifacts": {
+        "windows_x64_zip": {
+          "file_name": "HHM_FTP_Puller_V3.5.79_v2.zip",
+          "url": "https://releases.example.org/hhm/HHM_FTP_Puller_V3.5.79_v2.zip",
+          "size_bytes": 0,
+          "sha256": "REPLACE_WITH_REAL_64_HEX_SHA256_FTP_PULLER"
+        }
+      }
+    }
+  },
+  "licensing": {
+    "plans": [
+      "Demo 7 ngày",
+	  "Demo 15 ngày",
+      "1 tháng",
+      "6 tháng",
+      "1 năm",
+      "1 lần",
+      "Vĩnh viễn"
+    ],
+    "auth_fields": ["device_id_5_digits", "region_or_time_code", "activation_code"],
+    "registration_email": "duyhungbn.xyz@gmail.com"
+  }
+}
