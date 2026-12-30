@@ -1,73 +1,322 @@
 {
-  "schema_version": "1.0.0",
+  "schema_version": "2.0.0",
   "project": "QuanTrac_HHM — HHM Platform",
   "portal_url": "https://hhm-3m.blogspot.com/p/hhm.html",
+  "github_kb_url": "https://github.com/duyhungbn/hhm-quantrac-kb",
   "contact": {
     "owner": "Đào Duy Hùng",
-    "location": "Đại Đồng, Bắc Ninh, Việt Nam",
+    "location": "Đại Đồng, TP.Bắc Ninh, Việt Nam",
     "email": "duyhungbn.xyz@gmail.com",
-    "phone_zalo": "+84972588507"
+    "phone_zalo": "+84972588507",
+    "zalo": "https://zalo.me/84972588507",
+    "telegram": "https://t.me/hhm6868",
+    "messenger": "https://m.me/hungcoibn",
+    "whatsapp": "https://wa.me/84972588507",
+    "blogspot": "https://hhm-3m.blogspot.com/"
   },
-  "updated_at": "2026-12-28",
+  "updated_at": "2026-12-30",
+  "versions": [
+    {
+      "id": "quantrac-v4-0-0",
+      "version": "V4.0.0 v6",
+      "package": "QuanTrac_HHM_V4_0_0_Publish_OneDir_v6.zip",
+      "tier": "Đầy đủ — Máy chủ Trung tâm Đa trạm & AI",
+      "sha256": "AUTO_UPDATE_VIA_HHM_GITHUB_KB_SYNC",
+      "download_url": "https://hhm-3m.blogspot.com/p/hhm.html"
+    },
+    {
+      "id": "quantrac-v3-5-79",
+      "version": "V3.5.79 v7",
+      "package": "QuanTrac_HHM_V3_5_79_Publish_OneDir_v7.zip",
+      "tier": "Gọn nhẹ Mở rộng (API v1, Camera, Auto-Sampler)",
+      "sha256": "AUTO_UPDATE_VIA_HHM_GITHUB_KB_SYNC",
+      "download_url": "https://hhm-3m.blogspot.com/p/hhm.html"
+    },
+    {
+      "id": "quantrac-v3-5-78",
+      "version": "V3.5.78 v22",
+      "package": "QuanTrac_HHM_V3_5_78_Publish_OneDir_v22.zip",
+      "tier": "Gọn nhẹ Cơ bản Ổn định",
+      "sha256": "AUTO_UPDATE_VIA_HHM_GITHUB_KB_SYNC",
+      "download_url": "https://hhm-3m.blogspot.com/p/hhm.html"
+    }
+  ],
   "kb_entries": [
     {
-      "id": "overview-compliance",
+      "id": "overview-versions-download",
       "category": "tong_quan",
-      "title": "Tổng quan & Tuân thủ quy chuẩn",
-      "tags": ["quantrac_hhm", "v4_ai", "thong tu 10", "btnmt", "qcvn 40", "5 phut"],
-      "answer": "QuanTrac_HHM thu thập dữ liệu datalogger đa nguồn theo chu kỳ 5 phút, đánh giá QCVN 40:2011/BTNMT, tuân thủ Thông tư 10/2021/TT-BTNMT, hỗ trợ PWA Web và màn hình trình chiếu TV/LED /display luân phiên."
+      "title": "Tổng quan QuanTrac_HHM, 3 nhánh phiên bản & Link tải chính thức",
+      "tags": [
+        "tong quan",
+        "phien ban",
+        "v3.5.78",
+        "v3.5.79",
+        "v4.0.0",
+        "download",
+        "tai ve",
+        "link tai",
+        "sha256",
+        "thong tu 10",
+        "qcvn"
+      ],
+      "answer": "QuanTrac_HHM là hệ thống quản lý, giám sát, cảnh báo và xuất báo cáo dữ liệu quan trắc môi trường tự động 5 phút (Nước thải, Khí thải, Nước mặt, Nước ngầm, Không khí, Nước biển) tuân thủ Thông tư 10/2021/TT-BTNMT và Thông tư 52/2025/TT-BNNMT. Hiện có 3 nhánh phát hành đồng bộ: (1) V3.5.78 v22 — gọn nhẹ cơ bản ổn định; (2) V3.5.79 v7 — gọn nhẹ mở rộng thêm Public API v1, VN_AQI, Phí BVMT TT 02/2022, Camera RTSP & Auto-Sampler Modbus TCP; (3) V4.0.0 v6 — bản đầy đủ Máy chủ Trung tâm thêm Trạm từ xa HHM_Station_Agent (Outbound HTTPS 4G), Hàng đợi lệnh 2 chiều, Multi-Tenant, SQLite WAL Sharding / PostgreSQL TimescaleDB, FastAPI/WebSocket và Docker/MediaMTX. Tải phần mềm và kiểm tra SHA-256 chính thức tại cổng Blogspot: https://hhm-3m.blogspot.com/p/hhm.html (dữ liệu phiên bản đồng bộ từ https://github.com/duyhungbn/hhm-quantrac-kb)."
+    },
+    {
+      "id": "install-windows-docker-nas",
+      "category": "cai_dat",
+      "title": "Hướng dẫn cài đặt trên Windows (.exe --onedir), Dịch vụ nền 24/7, Docker & Synology NAS",
+      "tags": [
+        "cai dat",
+        "install",
+        "windows",
+        "exe",
+        "onedir",
+        "service",
+        "docker",
+        "mediamtx",
+        "cloudflared",
+        "synology",
+        "nas",
+        "onedrive"
+      ],
+      "answer": "1) Windows (.exe --onedir): Giải nén gói Release_KhachHang_...zip vào ổ cứng cục bộ NGOÀI OneDrive (VD: D:\\QuanTrac_HHM\\), giữ nguyên thư mục _internal\\ ngang hàng với tệp .exe để khởi động nhanh 1–2 giây. Bật 'Khởi động cùng Windows' trong phần mềm, hoặc chạy chuột phải Run as administrator tệp install_windows_service.bat (V4.0.0) để chạy nền 24/7 trước khi đăng nhập Windows. 2) Trạm từ xa qua 4G/NAT (V4.0.0): Giải nén Release_TramTuXa_HHM_Station_Agent_V4_0_0.zip trên máy trạm, nhập tệp agent_config.json (xuất từ Trung tâm) — chạy Outbound HTTPS 1 chiều không cần mở cổng router. 3) Docker / Synology NAS (V4.0.0): Chạy 'docker compose up -d --build' với stack sẵn gồm hhm-central (cổng 8080/8081), mediamtx (RTSP -> WebRTC/LL-HLS), profile 'tunnel' (Cloudflared HTTPS) và profile 'timescale' (TimescaleDB); mount thư mục ./data:/data và đặt múi giờ TZ=Asia/Ho_Chi_Minh (UTC+7)."
+    },
+    {
+      "id": "operation-4steps",
+      "category": "van_hanh",
+      "title": "Quy trình vận hành chuẩn 4 bước & chống chồng gộp dữ liệu",
+      "tags": [
+        "van hanh",
+        "4 buoc",
+        "cau hinh",
+        "thu muc nguon",
+        "raw_input",
+        "processed_readonly",
+        "chong chong gop",
+        "dong bo"
+      ],
+      "answer": "Quy trình thiết lập chuẩn 4 bước: Bước 1 — Mở QuanTrac_HHM, bấm 'Đổi quyền' đăng nhập ADMIN, vào Menu ≡ -> 'Thông số & Thứ tự' và 'Thông tin các trạm' để khai báo đơn vị/mã trạm/loại trạm (hoặc dùng nút 'Chọn từ kho mẫu' gồm 11 mẫu trạm chuẩn). Bước 2 — Vào 'Ngưỡng trạm & Cận vượt' đặt ngưỡng Min/Max và tỷ lệ Cận vượt (mặc định 85%, riêng pH hỗ trợ biên Min+0.3). Bước 3 — Mở HHM_FTP_Puller.exe (từ Menu ≡ -> Tải dữ liệu FTP/SFTP), cấu hình kết nối, kiểm tra đăng nhập, trỏ 'Thư mục gốc nhận file (Raw_Input)' và bật tải. Bước 4 — Quay lại QuanTrac_HHM -> 'Thư mục & Chuyển file': đặt Thư mục nguồn trùng khít Raw_Input, tách riêng Thư mục đích (Processed_ReadOnly), bật Read-Only và tạo thư mục con Trạm/Năm/Tháng/Ngày, nhấn 'Lưu & Quét ngay' rồi bấm 'Tiếp tục thu thập'. Hệ thống có khóa đơn luồng + kiểm tra SHA-256 + bỏ qua tệp tạm (.part/.hhm_tmp) nên không bao giờ chồng gộp dữ liệu."
+    },
+    {
+      "id": "ui-menu-explained",
+      "category": "giai_thich_muc",
+      "title": "Giải thích chi tiết từng mục trên giao diện & Menu (≡) của phần mềm QuanTrac_HHM",
+      "tags": [
+        "menu",
+        "giai thich",
+        "chuc nang",
+        "thanh cong cu",
+        "bieu do",
+        "tooltip",
+        "thong tin tram",
+        "nguong",
+        "bao cao",
+        "web",
+        "doi quyen"
+      ],
+      "answer": "Thanh tiêu đề trên cùng: Nút Menu (≡) mở danh mục chức năng; 'Sáng/Tối' đổi giao diện; 'Web' bật/tắt Web Dashboard cổng 8080 & lấy link trình chiếu /display; 'Đổi quyền' đăng nhập tài khoản RBAC; thanh trạng thái màu xanh/vàng/đỏ hiển thị cảnh báo trực tuyến và nhắc hạn bản quyền. Màn hình chính: Chọn trạm, 'Quét ngay', 'Dừng/Tiếp tục thu thập', lưới thẻ thông số đổi màu theo trạng thái (Xanh: Bình thường, Vàng: Cận vượt/Hiệu chuẩn 01, Đỏ: Vượt ngưỡng/Lỗi 02), biểu đồ xu hướng 12H–30 Ngày có hộp thông số di chuột nhỏ gọn tự canh giữa mép trên-dưới đồ thị. Danh sách trong Menu (≡): (1) Quan trắc trực tuyến; (2) Thông tin các trạm (quản lý info.xml & 5 tab hồ sơ: Kiểm định 45 ngày, Data Logger, Máy lấy mẫu, Hạn mức nước ngầm, Đa Camera); (3) Thư mục & Chuyển file; (4) Ngưỡng trạm & Cận vượt; (5) Thông số & Thứ tự; (6) Tra cứu & Xuất Báo cáo (Quý 1–4 / Năm, tab Thống kê Đếm Dữ liệu, lọc valid_only); (7) Cảnh báo & Lịch sử hoạt động (kèm duyệt tệp trùng bị sửa SHA-256 & nút Tiếp nhận cảnh báo); (8) Cảnh báo Đa kênh & Logo Công ty; (9) Tải dữ liệu FTP/SFTP; (10) Key bản quyền; (11) Hỗ trợ & Bản quyền HHM (gồm Zalo/Telegram/Messenger/WhatsApp/Blogspot, EULA, OSS, mã QR & form gửi hỗ trợ đính kèm HWID)."
     },
     {
       "id": "ftp-puller-oneway",
       "category": "van_hanh",
-      "title": "HHM_FTP_Puller — Tải 1 chiều & chống tệp rỗng",
-      "tags": ["ftp", "ftps", "sftp", "puller", "tai 1 chieu", "zero-byte", "o dia"],
-      "answer": "Đồng bộ FTP, FTPS, SFTP theo 2 luồng ưu tiên tệp mới/cũ, lọc theo năm/ngày gần đây, chống tệp rỗng (zero-byte) và xử lý di chuyển tệp an toàn khác ổ đĩa."
+      "title": "HHM_FTP_Puller — Tải 1 chiều (FTP/FTPS/SFTP), lọc ngày & chống tệp rỗng",
+      "tags": [
+        "ftp",
+        "ftps",
+        "sftp",
+        "puller",
+        "tai 1 chieu",
+        "download only",
+        "0-byte",
+        "zero-byte",
+        "khay dong ho",
+        "loc ngay"
+      ],
+      "answer": "HHM_FTP_Puller.exe chạy hoàn toàn 1 chiều (Download-Only), tuyệt đối không xóa/sửa/upload lên máy chủ FTP của Sở TNMT hay datalogger. Hỗ trợ nút 'Duyệt & chọn thư mục' trên server, lọc 'Chỉ tải tệp từ năm / ngày' (VD: 2026 hoặc 2026-12-01) để bỏ qua dữ liệu cũ, tự chống tệp rỗng 0-byte, tự cân bằng tải khi chạy nhiều trạm và ưu tiên chốt dữ liệu phút 58 trước giờ báo cáo. Khi thu nhỏ hoặc bấm X, phần mềm tự ẩn gọn xuống khay đồng hồ Windows và chạy nền 24/7 (khóa thoát bằng mật khẩu ADMIN đang hoạt động)."
     },
     {
-      "id": "monitoring-alerts",
+      "id": "reports-excel-counting",
       "category": "van_hanh",
-      "title": "Giám sát chuẩn, tính trung bình 8 giờ & cảnh báo đa kênh",
-      "tags": ["8 gio", "hieu chuan", "mat ket noi", "canh bao", "telegram", "zalo", "whatsapp", "messenger", "spam"],
-      "answer": "Tự động tính trung bình 8 giờ, tách riêng trạng thái hiệu chuẩn và mất kết nối, thống kê quý/năm, phát hiện bất thường bằng AI (V4_AI) và gửi cảnh báo chống lặp tin qua Telegram, Zalo, WhatsApp, Messenger."
+      "title": "Thống kê Đếm Dữ liệu Quý/Năm, Trung bình 1h/8h/Ngày & Xuất Excel chuẩn",
+      "tags": [
+        "bao cao",
+        "quy",
+        "nam",
+        "dem du lieu",
+        "dem file",
+        "trung binh",
+        "8 gio",
+        "excel",
+        "valid_only",
+        "phi bvmt",
+        "vn_aqi"
+      ],
+      "answer": "Tại mục 'Tra cứu & Xuất Báo cáo' (Desktop và Web): chọn nhanh Quý 1–4 hoặc Cả năm, chọn chu kỳ 5 phút / TB 1 Giờ / TB 8 Giờ / TB 1 Ngày / TB 1 Tháng / TB 1 Năm, bật tùy chọn 'Chỉ tính DL hợp lệ (valid_only)' để loại mã 01/02 và giá trị sai vật lý khi tính trung bình mà vẫn giữ nguyên dữ liệu gốc. Tab 'Thống kê Đếm Dữ liệu' tự động tính số file nhận (chuẩn 288 file/ngày), tỷ lệ nhận (%), số dữ liệu trung bình và phân tách trạng thái 00/01/02/Vượt ngưỡng kèm biểu đồ Donut. File Excel xuất siêu tốc (~1 giây cho 3 ngày) đồng bộ màu cảnh báo 100% với giao diện, gồm 3–5 sheet: BC (số liệu), VuotNguong_Va_Loi, ThongKe_BaoCao, PhapLy_Va_MauTram, và TongHop_PhiBVMT_TaiLuong (lưu lượng m³ & tải lượng kg theo TT 02/2022 trên bản V3.5.79/V4.0.0)."
     },
     {
-      "id": "deploy-install",
-      "category": "cai_dat",
-      "title": "Cài đặt trên Windows (.exe), Docker & Synology NAS",
-      "tags": ["cai dat", "windows", "exe", "onedir", "background", "docker", "synology", "nas", "utc+7"],
-      "answer": "Trên Windows (.exe) nên chạy chế độ onedir/background để tách luồng thu thập khỏi giao diện. Trên Docker hoặc Synology NAS cần mount đúng thư mục dữ liệu, phân quyền đọc/ghi và đồng bộ múi giờ UTC+7."
+      "id": "alerts-multichannel-camera",
+      "category": "van_hanh",
+      "title": "Cảnh báo 3 lớp, Đa kênh 24/7, Ảnh sự cố _INCIDENT.jpg & Tiếp nhận cảnh báo",
+      "tags": [
+        "canh bao",
+        "telegram",
+        "zalo",
+        "whatsapp",
+        "messenger",
+        "email smtp",
+        "chong spam",
+        "tiep nhan",
+        "camera",
+        "incident",
+        "web push"
+      ],
+      "answer": "Hệ thống cảnh báo đồng bộ 3 lớp (Desktop, Web Dashboard, Tin nhắn Đa kênh) cho Vượt ngưỡng, Cận vượt, Hiệu chuẩn (01), Lỗi thiết bị (02), Mất kết nối, Kiểm định 45 ngày, Lấy mẫu tự động và Hết hạn bản quyền. Hỗ trợ Telegram, Zalo OA/Webhook, WhatsApp Cloud API, Messenger, Email SMTP riêng của Khách hàng (tách biệt với Email Nhà phát triển HHM) và Web Push nền PWA (V4.0.0). Có chống lặp Anti-Spam (mặc định 300s), nút 'Tiếp nhận cảnh báo' gửi phản hồi 'ĐÃ TIẾP NHẬN' ngược lên nhóm chat (tạm hoãn lặp 30 phút), và tùy chọn tự chụp ảnh Camera hiện trường gắn nhãn _INCIDENT.jpg gửi kèm Telegram/Email/Zalo/WhatsApp/Messenger (V4.0.0)."
     },
     {
-      "id": "licensing-rbac",
+      "id": "licensing-6tiers-expiry-alerts",
       "category": "cap_phep",
-      "title": "6 gói bản quyền & phân quyền RBAC 3 cấp",
-      "tags": ["ban quyen", "dung thu 1 tuan", "15 ngay", "6 thang", "1 nam", "1 lan", "vinh vien", "rbac", "ma thiet bi", "pin"],
-      "answer": "Gói bản quyền gồm: Dùng thử 1 tuần, Dùng thử 15 ngày, 6 tháng, 1 năm, 1 lần, Vĩnh viễn. RBAC 3 cấp (Admin / Operator / Viewer) xác thực PIN và tự động hạ quyền khi nhàn rỗi. Khi đăng ký gửi đơn vị, người liên hệ, SĐT, email nhận key, mã thiết bị và bản phần mềm."
+      "title": "6 nhóm Key bản quyền, Gửi Email kích hoạt tự động & Nhắc hết hạn trước 5 ngày / 1 giờ",
+      "tags": [
+        "ban quyen",
+        "key",
+        "6 nhom key",
+        "t1w",
+        "t15d",
+        "6m",
+        "1y",
+        "1l",
+        "vm",
+        "6 thang",
+        "1 nam",
+        "vinh vien",
+        "hwid",
+        "het han",
+        "nhac han",
+        "5 ngay",
+        "1 gio",
+        "email"
+      ],
+      "answer": "Phần mềm hỗ trợ đồng bộ 6 nhóm Key chuẩn gắn mã phần cứng (HWID) và Kho mã hóa 5 lớp (License Vault): • T1W — Dùng thử 1 tuần (7 ngày)\n• T15D — Dùng thử 15 ngày (15 ngày)\n• 6M — Bản quyền 6 tháng (180 ngày)\n• 1Y — Bản quyền 1 năm (365 ngày)\n• 1L — Sử dụng 1 lần (chặn tái sử dụng)\n• VM — Sử dụng vĩnh viễn (không giới hạn thời hạn)\nKhi người dùng nhập Key (cả trường hợp HỢP LỆ lẫn KHÔNG HỢP LỆ hoặc Key 1L đã dùng), phần mềm tự động gửi email thông báo về quản trị HHM (duyhungbn.xyz@gmail.com) trên luồng nền không treo giao diện. Với các Key có thời hạn (T1W, T15D, 6M, 1Y), hệ thống tự động cảnh báo sắp hết hạn trước 5 ngày (nhắc lại đúng 1 lần/ngày) và cảnh báo khẩn cấp trước 1 giờ khi hết hạn đồng loạt trên tất cả các nền tảng nhận thông báo (Telegram, Zalo, WhatsApp, Messenger, Email Khách hàng, Email Quản trị HHM, Web Push PWA, Banner Desktop & Web). Để đăng ký Key, mở 'Hỗ trợ & Bản quyền HHM' gửi biểu mẫu kèm mã HWID hoặc liên hệ Zalo/SĐT +84972588507."
     },
     {
-      "id": "troubleshooting-connections",
+      "id": "rbac-default-accounts-policy",
+      "category": "bao_mat",
+      "title": "Phân quyền RBAC 3 cấp & Quy tắc tự khóa / tự khôi phục tài khoản mặc định (admin & operator)",
+      "tags": [
+        "rbac",
+        "tai khoan",
+        "mat khau",
+        "admin",
+        "operator",
+        "viewer",
+        "HHM.BN-OPER",
+        "tam khoa",
+        "khoi phuc",
+        "tu ha quyen",
+        "phan quyen"
+      ],
+      "answer": "Hệ thống phân quyền RBAC 3 cấp dùng chung Desktop, Web Dashboard và HHM_FTP_Puller (mã hóa PBKDF2-HMAC-SHA256 200.000 vòng): ADMIN (toàn quyền), OPERATOR (vận hành, tiếp nhận sự cố, xuất báo cáo), VIEWER (chỉ xem theo phạm vi trạm allowed_stations và quyền can_export). Tài khoản Vận hành mặc định: tên đăng nhập 'operator', mật khẩu mặc định 'HHM.BN-OPER'. Quy tắc bảo mật tài khoản mặc định đồng bộ trên tất cả phần mềm: (1) Ngay khi cơ sở dữ liệu phát sinh thêm bất kỳ tài khoản Vận hành (OPERATOR) mới nào, tài khoản mặc định 'operator' sẽ tự động bị tạm khóa không sử dụng được, và chỉ tự động khôi phục khi toàn bộ các tài khoản OPERATOR phát sinh đã bị xóa hết. (2) Tương tự, ngay khi phát sinh thêm tài khoản Quản trị (ADMIN) mới, tài khoản mặc định 'admin' sẽ tự động bị tạm khóa trên cả Desktop, Web và HHM_FTP_Puller, và chỉ tự động khôi phục khi không còn tài khoản ADMIN mới phát sinh nào. (3) Phần mềm quản lý CSDL HHM_Auth_Store_Viewer.exe có toàn quyền đổi mật khẩu mọi tài khoản, tạo và xóa các tài khoản phát sinh để quản trị hoặc khôi phục lại tài khoản mặc định khi cần."
+    },
+    {
+      "id": "advanced-features-ai-pwa-central",
+      "category": "tinh_nang_nang_cao",
+      "title": "Tính năng nâng cao: AI cục bộ 7 lớp, /display TV/LED, PWA, Camera, Auto-Sampler & Central Server V4",
+      "tags": [
+        "ai",
+        "local-first",
+        "display",
+        "tv",
+        "led",
+        "pwa",
+        "web push",
+        "vapid",
+        "public api",
+        "autosampler",
+        "modbus",
+        "rtsp",
+        "multi-tenant",
+        "sharding",
+        "postgresql",
+        "fastapi",
+        "websocket",
+        "station agent"
+      ],
+      "answer": "• Trung tâm AI Cục bộ (Local-First): Chạy 100% trên máy trạm (không gửi dữ liệu ra ngoài) gồm 7 lớp kiểm định (sai vật lý, cảm biến treo phẳng Flatline, gai đột biến Modified Z-Score/IQR, bất thường đa biến Mahalanobis, dự báo sớm chạm ngưỡng OLS, mất mốc thời gian, Điểm sức khỏe AI 0–100). • Trình chiếu TV/LED (/display?key=...): Khóa gọn khung 100dvh không cuộn, tự xoay nổi bật từng thông số mỗi 8 giây trên biểu đồ 30 ngày, hỗ trợ nhúng iframe, bộ đệm chống trắng khi rớt mạng, Heartbeat Online/Offline và cổng LED payload (V4.0.0). • Ứng dụng Web PWA: Cài lên Windows/Android/iOS bằng nút 'Cài đặt App', nhận Web Push nền qua VAPID/pywebpush (V4.0.0). • Public API v1 (/api/public/v1/*): Công bố dữ liệu theo K2 Đ102 NĐ 08/2022/NĐ-CP bảo vệ bằng API Key + CORS + Rate-limit (V3.5.79/V4.0.0). • Điều khiển Máy lấy mẫu tự động (Auto-Sampler): Hỗ trợ Modbus TCP LAN, RS-485 COM (tự quét nhận diện thiết bị theo 6 hồ sơ hãng), khóa an toàn 15–30 phút, chặn đầy bình và cổng lấy mẫu từ xa HTTPS + Hàng đợi lệnh 2 chiều (V4.0.0). • Kiến trúc Máy chủ Trung tâm V4.0.0: Phân cấp Đa đơn vị Multi-Tenant (giao quyền trạm cứng giữa Tenant và User), phân mảnh SQLite WAL theo từng trạm (data/stations/<MA_TRAM>.db), bộ chuyển đổi PostgreSQL/TimescaleDB và máy chủ FastAPI + Uvicorn + WebSocket (/ws/live, /ws/central)."
+    },
+    {
+      "id": "maintenance-admin-tools",
+      "category": "bao_tri",
+      "title": "Công cụ bảo trì: HHM_Auth_Store_Viewer, HHM_Updater, HHM_Batch_Rename, HHM_Key_Generator & HHM_GitHub_KB_Sync",
+      "tags": [
+        "bao tri",
+        "viewer",
+        "auth store viewer",
+        "updater",
+        "batch rename",
+        "key generator",
+        "github sync",
+        "sao luu",
+        "nas",
+        "niem phong vault"
+      ],
+      "answer": "• HHM_Auth_Store_Viewer.exe: Quản lý tập trung hhm_auth_store.db, đọc hợp nhất đa nguồn & xuất Excel 4 sheet, quản trị tài khoản RBAC, SMTP, 4 kênh chat, Logo công ty, Hồ sơ /display, Station Agent, Multi-Tenant và DB Sharding. Thanh công cụ trên cùng dùng 10 nút biểu tượng gọn (🔄 Tải lại, 🔐 Niêm phong Vault, 📂 Mở .db, 📁 Quét thư mục, 🖼 Icon, 💳 QR, 🏢 Logo Cty, 🗑 Xóa Logo, 📊 Xuất Excel, ☁ Đồng bộ GitHub KB) kèm chú thích khi trỏ chuột và tự rút gọn phần giữa đường dẫn (VD: D:\\...\\ThuMucCuoi). • HHM_Updater.exe: Cập nhật phiên bản mới hoặc nạp gói dữ liệu an toàn 1 chạm — tự dừng phần mềm, sao lưu CSDL và giữ nguyên 100% dữ liệu/bản quyền/cấu hình. • HHM_Batch_Rename.exe: Đọc mốc thời gian trong file cũ để đổi tên chuẩn <MA_TRAM>_<YYYYMMDDHHMMSS>.txt và phân cây thư mục hàng loạt. • HHM_Key_Generator.exe: Tạo Key bản quyền đủ 6 nhóm (T1W, T15D, 6M, 1Y, 1L, VM) theo mã trạm, ALL hoặc gói số trạm (S5–S100). • HHM_GitHub_KB_Sync.exe (nằm trong thư mục Release_QuanTri_...): Công cụ cập nhật SHA-256 vào latest.json và tải trực tiếp 2 tệp hhm-kb-offline.json & latest.json lên kho GitHub https://github.com/duyhungbn/hhm-quantrac-kb."
+    },
+    {
+      "id": "troubleshooting-common-errors",
       "category": "khac_phuc_loi",
-      "title": "Khắc phục sự cố kết nối & Proxy bị chặn",
-      "tags": ["loi", "ket noi", "ftp loi", "proxy", "apps script", "fallback", "offline", "timeout"],
-      "answer": "1) Lỗi FTP/SFTP: kiểm tra cổng, firewall, thông tin xác thực và quyền ghi thư mục đích. 2) Tệp không vào trạm: kiểm tra bộ lọc năm/ngày và tệp 0-byte. 3) Giao diện đứng: chuyển sang onedir/background. 4) Proxy Apps Script trả HTML/bị chặn: bật KB Offline fallback và dùng nút copy/email/tải .txt."
+      "title": "Khắc phục các lỗi thường gặp (Bản quyền STATE_MISMATCH, Tài khoản mặc định bị khóa, Viewer, FTP, pyarrow, Đồng hồ)",
+      "tags": [
+        "loi",
+        "khac phuc",
+        "sua loi",
+        "state_mismatch",
+        "lech kho ma hoa",
+        "het ban quyen",
+        "khong dang nhap duoc",
+        "pyarrow",
+        "ftp loi",
+        "chong lui dong ho",
+        "khong thay nut",
+        "proxy"
+      ],
+      "answer": "1) Báo đỏ 'license_state không khớp với Kho mã hóa (STATE_MISMATCH)' hoặc hết hạn dùng thử: Nhập trực tiếp một Key bản quyền chính thức nhóm 6M (6 tháng), 1Y (1 năm), 1L (1 lần) hoặc VM (vĩnh viễn) vào ô Nhập Key — hệ thống sẽ tự đồng bộ lại Kho mã hóa và gỡ thanh đỏ ngay lập tức; hoặc dùng nút tím 🔐 (Niêm phong Vault) trong HHM_Auth_Store_Viewer.exe của đúng phiên bản. Không sửa tay SQLite và không đặt thư mục cài trong OneDrive. 2) Không đăng nhập được bằng tài khoản mặc định 'admin' hoặc 'operator': Kiểm tra xem trong CSDL đã có thêm tài khoản ADMIN hoặc OPERATOR mới hay chưa (quy tắc bảo mật tự khóa tài khoản mặc định khi có tài khoản mới phát sinh). Hãy đăng nhập bằng tài khoản mới đã tạo, hoặc mở HHM_Auth_Store_Viewer.exe để đổi mật khẩu / xóa các tài khoản phát sinh nhằm khôi phục tự động tài khoản mặc định. 3) Không thấy đủ nút trên HHM_Auth_Store_Viewer cũ: Nâng cấp lên bản mới (V3.5.78 v22 / V3.5.79 v7 / V4.0.0 v6) đã chuyển toàn bộ thanh tiêu đề sang nút biểu tượng gọn có Tooltip và rút gọn phần giữa đường dẫn. 4) Báo lùi đồng hồ (Anti-Clock-Rollback): Đồng bộ lại ngày giờ chuẩn Windows (UTC+7). 5) Lỗi FTP/SFTP hoặc tệp không vào trạm: Kiểm tra cổng, firewall, bộ lọc 'Chỉ tải từ năm/ngày', đảm bảo thư mục Raw_Input của FTP Puller trùng khít Thư mục nguồn của QuanTrac_HHM và tệp không phải 0-byte. 6) Lỗi pyarrow khi đóng gói: Dùng đúng Python 3.12 64-bit và build_and_release.bat có sẵn rth_disable_pyarrow.py."
     },
     {
-      "id": "blogspot-ai-update-workflow",
+      "id": "github-blogspot-sync-workflow",
       "category": "cap_nhat_blogspot",
-      "title": "Quy trình cập nhật thông tin mới từ Blogspot cho AI sử dụng",
-      "tags": ["blogspot", "cap nhat", "json feed", "kb offline", "ai", "nhan", "release"],
-      "answer": "Bước 1: Đăng bài/trang mới trên Blogspot gắn nhãn (VD: Release, QuanTrac_HHM). Bước 2: Cập nhật các mục mới vào file hhm-kb-offline.json (hoặc mảng KB_FAQ). Bước 3: Tải file JSON lên host/repo có CORS hoặc dán bản cập nhật vào trang Blogger. Bước 4: Trong chatbot, ưu tiên đọc KB Offline mới nhất trước khi gọi Proxy (có timeout để tự fallback)."
+      "title": "Quy trình đồng bộ hhm-kb-offline.json & latest.json lên GitHub (duyhungbn/hhm-quantrac-kb) cho Blogspot",
+      "tags": [
+        "blogspot",
+        "github",
+        "duyhungbn",
+        "hhm-quantrac-kb",
+        "hhm-kb-offline.json",
+        "latest.json",
+        "chatbot",
+        "sync",
+        "pat",
+        "token",
+        "jsdelivr"
+      ],
+      "answer": "Trong thư mục quản trị Release_QuanTri_... luôn có sẵn 2 tệp hhm-kb-offline.json, latest.json và công cụ HHM_GitHub_KB_Sync.exe (hoặc bấm biểu tượng đám mây ☁ ngay trên thanh tiêu đề HHM_Auth_Store_Viewer.exe). Cách đồng bộ: (1) Tạo GitHub Fine-grained Personal Access Token (PAT) cấp quyền 'Contents: Read and write' cho kho https://github.com/duyhungbn/hhm-quantrac-kb. (2) Mở HHM_GitHub_KB_Sync.exe, dán Token, tùy chọn bấm 'Chọn .zip & Cập nhật SHA-256' để điền mã băm thật vào latest.json. (3) Bấm 'Kiểm tra JSON' rồi bấm 'Tải 2 tệp lên GitHub ngay'. Công cụ tự đẩy cả 2 tệp lên nhánh main và trả về đường dẫn CDN jsDelivr (https://cdn.jsdelivr.net/gh/duyhungbn/hhm-quantrac-kb@main/hhm-kb-offline.json và latest.json) để trang Blogspot (https://hhm-3m.blogspot.com/p/hhm.html) và Chatbot AI tự động đọc bản mới nhất."
     }
   ],
   "blogspot_update_guide": {
-    "labels_recommended": ["Release", "QuanTrac_HHM", "V4_AI", "HuongDan"],
+    "github_repo": "https://github.com/duyhungbn/hhm-quantrac-kb",
+    "cdn_kb_url": "https://cdn.jsdelivr.net/gh/duyhungbn/hhm-quantrac-kb@main/hhm-kb-offline.json",
+    "cdn_latest_url": "https://cdn.jsdelivr.net/gh/duyhungbn/hhm-quantrac-kb@main/latest.json",
+    "labels_recommended": [
+      "Release",
+      "QuanTrac_HHM",
+      "V4_AI",
+      "HuongDan"
+    ],
     "feed_endpoint_template": "https://hhm-3m.blogspot.com/feeds/posts/default/-/Release?alt=json&max-results=20",
     "steps": [
-      "Soạn bài cập nhật phiên bản hoặc hướng dẫn khắc phục lỗi trên Blogger và gắn nhãn chuẩn.",
-      "Thêm bản ghi mới vào mảng kb_entries trong hhm-kb-offline.json (giữ id duy nhất, tags không dấu lẫn có dấu, answer ngắn gọn).",
-      "Xuất bản file JSON ở vị trí mà trang có thể fetch (hoặc nhúng trực tiếp vào script nếu chạy 100% offline).",
-      "Kiểm tra lại ô tìm kiếm phiên bản và chatbot bằng 2-3 từ khóa thực tế (ví dụ: FTP, V4_AI, 6 thang)."
+      "Mở công cụ HHM_GitHub_KB_Sync.exe trong thư mục Release_QuanTri_... (hoặc bấm nút biểu tượng ☁ trên HHM_Auth_Store_Viewer.exe).",
+      "Dán GitHub Personal Access Token (PAT có quyền Contents: Read and write cho kho duyhungbn/hhm-quantrac-kb).",
+      "Nếu mới đóng gói .zip mới, chọn mã sản phẩm và bấm 'Chọn .zip & Cập nhật SHA-256' để tự ghi mã băm chuẩn vào latest.json.",
+      "Bấm 'Kiểm tra JSON' và bấm 'Tải 2 tệp lên GitHub ngay' để cập nhật trực tiếp hhm-kb-offline.json và latest.json cho trang Blogspot & Chatbot."
     ]
   }
 }
