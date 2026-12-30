@@ -1,6 +1,6 @@
 {
   "schema": "hhm.latest.v1",
-  "updated_at": "2026-12-29T23:40:29Z",
+  "updated_at": "2026-12-29T23:40:13Z",
   "repo_url": "https://github.com/duyhungbn/hhm-quantrac-kb",
   "portal_url": "https://hhm-3m.blogspot.com/p/hhm.html",
   "items": [
@@ -16,7 +16,7 @@
       "desc_vi": "Nhánh đầy đủ Máy chủ Trung tâm: AI 7 lớp, /display 30 ngày & Heartbeat LED, HHM_Station_Agent từ xa 4G/HTTPS, Multi-Tenant, SQLite WAL Sharding / PostgreSQL, Docker/FastAPI, 6 loại Key + nhắc hạn 5 ngày/1 giờ, RBAC tự khóa TK mặc định (operator: HHM.BN-OPER) & công cụ GitHub KB Sync.",
       "desc_en": "Full Central Server edition: 7-layer local AI, 30-day /display & LED heartbeat, remote HHM_Station_Agent, Multi-Tenant, SQLite WAL Sharding / PostgreSQL, Docker/FastAPI, 6 license tiers with 5d/1h expiry alerts, RBAC default-account auto-suspend, and GitHub KB Sync tool.",
       "sha256": "AUTO_UPDATE_VIA_HHM_GITHUB_KB_SYNC",
-      "download_url": "https://hhm-3m.blogspot.com/p/hhm.html"
+      "download_url": "https://drive.google.com/uc?export=download&id=1PZQNzjUYBTxPGdRZZ4T0OCTpFigbV0PV"
     },
     {
       "id": "quantrac-v3-5-79",
@@ -30,7 +30,7 @@
       "desc_vi": "Nhánh gọn nhẹ mở rộng: Public API v1, VN_AQI, Phí BVMT TT 02/2022, Camera RTSP & Auto-Sampler Modbus TCP, 6 loại Key + email kích hoạt + nhắc hạn 5 ngày/1 giờ, RBAC tự khóa TK mặc định (operator: HHM.BN-OPER), Viewer biểu tượng gọn & GitHub KB Sync.",
       "desc_en": "Lightweight extended edition with Public API v1, VN_AQI, environmental fee report, RTSP Camera & Modbus TCP Auto-Sampler, 6 license tiers with activation email & 5d/1h expiry alerts, RBAC default-account auto-suspend, compact Viewer toolbar & GitHub KB Sync.",
       "sha256": "AUTO_UPDATE_VIA_HHM_GITHUB_KB_SYNC",
-      "download_url": "https://hhm-3m.blogspot.com/p/hhm.html"
+      "download_url": "https://drive.google.com/uc?export=download&id=10xTfNToCH2ptHt3vxUfRqJHn00PH2ODG"
     },
     {
       "id": "quantrac-v3-5-78",
@@ -44,7 +44,7 @@
       "desc_vi": "Nhánh gọn nhẹ ổn định cho trạm đơn lẻ/nhà máy: AI cục bộ, /display 30 ngày, Kho mẫu trạm, 6 loại Key + email kích hoạt + nhắc hạn 5 ngày/1 giờ, RBAC tự khóa TK mặc định (operator: HHM.BN-OPER), sửa tooltip đồ thị, Viewer biểu tượng gọn & GitHub KB Sync.",
       "desc_en": "Core stable edition for single/plant stations: local AI, 30-day /display, station templates, 6 license tiers with activation email & 5d/1h expiry alerts, RBAC default-account auto-suspend (operator: HHM.BN-OPER), centered chart tooltip, compact Viewer toolbar & GitHub KB Sync.",
       "sha256": "AUTO_UPDATE_VIA_HHM_GITHUB_KB_SYNC",
-      "download_url": "https://hhm-3m.blogspot.com/p/hhm.html"
+      "download_url": "https://drive.google.com/file/d/1RXQre54Y9kYekaRsSQpS3AJjUne0Njyc/view?usp=drive_link"
     },
     {
       "id": "datalogger-5min-v5-11",
