@@ -1,0 +1,82 @@
+name: Validate & Sign latest_Led.json
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - "latest_Led.json"
+      - "sign_latest_led.py"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sign-latest-led-json
+  cancel-in-progress: true
+
+jobs:
+  validate-and-sign:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Validate 6 stations schema in latest_Led.json
+        run: |
+          python - <<'EOF'
+          import json
+          from pathlib import Path
+
+          path = Path("latest_Led.json")
+          if not path.exists():
+              raise SystemExit("ERROR: Missing latest_Led.json")
+
+          data = json.loads(path.read_text(encoding="utf-8"))
+          stations = data.get("stations")
+          if not isinstance(stations, dict):
+              raise SystemExit("ERROR: 'stations' must be an object")
+
+          required = ["NT_01", "NT_02", "NT_03", "NM_01", "NN_01", "KT_01"]
+          missing = [k for k in required if k not in stations]
+          if missing:
+              raise SystemExit(f"ERROR: Missing required stations: {missing}")
+
+          for sid in required:
+              st = stations[sid]
+              params = st.get("params") if isinstance(st, dict) else None
+              if not isinstance(params, list) or len(params) == 0:
+                  raise SystemExit(f"ERROR: Station {sid} must have non-empty 'params' list")
+              for i, p in enumerate(params):
+                  if not isinstance(p, dict) or "name" not in p or "val" not in p:
+                      raise SystemExit(f"ERROR: Invalid param at {sid}[{i}]")
+
+          print("OK: All 6 stations validated.")
+          EOF
+
+      - name: Sign latest_Led.json with SHA-256
+        run: |
+          python sign_latest_led.py latest_Led.json
+
+      - name: Commit and push if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          if git diff --quiet -- latest_Led.json; then
+            echo "No changes to latest_Led.json after signing."
+            exit 0
+          fi
+
+          git add latest_Led.json
+          git commit -m "chore(led): update sha256 for latest_Led.json [skip ci]"
+          git pull --rebase origin main
+          git push origin main
