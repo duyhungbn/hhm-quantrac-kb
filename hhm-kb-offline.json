@@ -18,24 +18,24 @@
   "versions": [
     {
       "id": "quantrac-v4-0-0",
-      "version": "V4.0.0 v6",
-      "package": "QuanTrac_HHM_V4_0_0_Publish_OneDir_v6.zip",
+      "version": "V4.0.0 v7",
+      "package": "QuanTrac_HHM_V4_0_0_Publish_OneDir_v7.zip",
       "tier": "Đầy đủ — Máy chủ Trung tâm Đa trạm & AI",
       "sha256": "AUTO_UPDATE_VIA_HHM_GITHUB_KB_SYNC",
       "download_url": "https://drive.google.com/uc?export=download&id=1PZQNzjUYBTxPGdRZZ4T0OCTpFigbV0PV"
     },
     {
       "id": "quantrac-v3-5-79",
-      "version": "V3.5.79 v7",
-      "package": "QuanTrac_HHM_V3_5_79_Publish_OneDir_v7.zip",
+      "version": "V3.5.79 v8",
+      "package": "QuanTrac_HHM_V3_5_79_Publish_OneDir_v8.zip",
       "tier": "Gọn nhẹ Mở rộng (API v1, Camera, Auto-Sampler)",
       "sha256": "AUTO_UPDATE_VIA_HHM_GITHUB_KB_SYNC",
       "download_url": "https://drive.google.com/uc?export=download&id=10xTfNToCH2ptHt3vxUfRqJHn00PH2ODG"
     },
     {
       "id": "quantrac-v3-5-78",
-      "version": "V3.5.78 v22",
-      "package": "QuanTrac_HHM_V3_5_78_Publish_OneDir_v22.zip",
+      "version": "V3.5.78 v23",
+      "package": "QuanTrac_HHM_V3_5_78_Publish_OneDir_v23.zip",
       "tier": "Gọn nhẹ Cơ bản Ổn định",
       "sha256": "AUTO_UPDATE_VIA_HHM_GITHUB_KB_SYNC",
       "download_url": "https://drive.google.com/file/d/1RXQre54Y9kYekaRsSQpS3AJjUne0Njyc/view?usp=drive_link"
