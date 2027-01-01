@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T21:43:45+00:00",
+  "generated_at": "2027-01-01T03:34:16+00:00",
   "protocol": "TT 10/2021/TT-BTNMT",
   "interval_minutes": 5,
   "stations": {
@@ -1231,5 +1231,5 @@
       ]
     }
   },
-  "sha256": "76c8d46d53628bea67b30eaf1d0ab40337a684f357363f0a6451aa96cb3e4d54"
+  "sha256": "d1b9de2f156fcfa1ff4673cfbe3762b24a178995ca5ef205afcd5c8ca0ea7c37"
 }
